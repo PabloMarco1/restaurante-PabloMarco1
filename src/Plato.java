@@ -6,6 +6,10 @@ public class Plato extends Producto {
 
     @Override
     public double precioPedido(int unidades) {
-        return unidades * getPrecio();
+        double precio = unidades * getPrecio();
+        if (unidades >= 4) {
+            precio = precio * 0.9;
+        }
+        return precio;
     }
 }
