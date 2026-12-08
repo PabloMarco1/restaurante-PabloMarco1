@@ -11,7 +11,7 @@ public class Main {
         pedido.add(new Bebida("Refresco", 2.5));
         pedido.add(new Postre("Flan", 4));
 
-        int unidades = 2;
+        int unidades = 4;
         double total = 0;
         for (Producto p : pedido) {
             double precio = p.precioPedido(unidades);
