@@ -9,6 +9,7 @@ public class Main {
         List<Producto> pedido = new ArrayList<>();
         pedido.add(new Plato("Paella", 14));
         pedido.add(new Bebida("Refresco", 2.5));
+        pedido.add(new Postre("Flan", 4));
 
         int unidades = 2;
         double total = 0;
