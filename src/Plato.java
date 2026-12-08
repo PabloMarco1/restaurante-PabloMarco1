@@ -10,5 +10,6 @@ public class Plato extends Producto {
         if (unidades >= 4) {
             precio = precio * 0.9;
         }
-        return precioFinal;
+        return precio;
     }
+}
