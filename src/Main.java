@@ -4,11 +4,12 @@ import java.util.List;
 public class Main {
 
     public static void main(String[] args) {
-        System.out.println("Restaurante - Pedidos v2.0");
+        System.out.println("Restaurante La Mar - Moraira - Pedidos v2.0");
 
         List<Producto> pedido = new ArrayList<>();
         pedido.add(new Plato("Paella", 14));
         pedido.add(new Bebida("Refresco", 2.5));
+        pedido.add(new Postre("Flan", 4));
 
         int unidades = 2;
         double total = 0;
