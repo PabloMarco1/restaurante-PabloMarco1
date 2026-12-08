@@ -4,7 +4,7 @@ import java.util.List;
 public class Main {
 
     public static void main(String[] args) {
-        System.out.println("Restaurante - Pedidos");
+        System.out.println("Restaurante - Pedidos v2.0");
 
         List<Producto> pedido = new ArrayList<>();
         pedido.add(new Plato("Paella", 14));
